@@ -1,0 +1,44 @@
+{
+  "case_id": "CASE-05",
+  "patient": {
+    "patient_id": "PT-0005",
+    "patient_name": "Joseph Kayitare",
+    "sex": "Male",
+    "dob": "1968-01-30",
+    "allergies": "No known allergies",
+    "medical_history": "Type 2 diabetes (2015), hypertension, smokes about 10 cigarettes per day",
+    "medication": "Metformin 500 mg twice daily; Enalapril 10 mg once daily"
+  },
+  "vital_signs": {
+    "signs_date": "2026-12-05",
+    "temperature": 36.8,
+    "pulse": 104,
+    "respiratory_rate": 20,
+    "bp": "148/92",
+    "weight": 84,
+    "height": 174,
+    "spo2_percent": 96
+  },
+  "encounter": {
+    "name": "ENC-0005",
+    "encounter_date": "2026-12-05",
+    "practitioner": "Dr. Demo A",
+    "symptoms": "Upper abdominal discomfort, nausea",
+    "diagnosis": "Dyspepsia",
+    "encounter_comment": "Upper abdominal discomfort since this morning, described as 'heavy' rather than burning. Nausea, no vomiting. Was sweating earlier. Comes and goes, 6 out of 10 now. Usually eats late at night. No cough.",
+    "drug_prescription": [
+      {
+        "drug_code": "Omeprazole",
+        "dosage": "20 mg once daily",
+        "period": "14 days"
+      },
+      {
+        "drug_code": "Aluminium hydroxide/Magnesium hydroxide suspension",
+        "dosage": "10 mL three times daily",
+        "period": "7 days"
+      }
+    ],
+    "lab_test_prescription": []
+  },
+  "lab_tests": []
+}

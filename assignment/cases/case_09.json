@@ -1,0 +1,39 @@
+{
+  "case_id": "CASE-09",
+  "patient": {
+    "patient_id": "PT-0009",
+    "patient_name": "Eric Niyonzima",
+    "sex": "Male",
+    "dob": "2007-04-12",
+    "allergies": "No known allergies",
+    "medical_history": "Sickle cell disease (HbSS). Two admissions for pain crisis.",
+    "medication": "Folic acid 5 mg daily; Hydroxyurea 500 mg daily"
+  },
+  "vital_signs": {
+    "signs_date": "2026-12-09",
+    "temperature": 39.2,
+    "pulse": 124,
+    "respiratory_rate": 24,
+    "bp": "108/66",
+    "weight": 55,
+    "height": 170,
+    "spo2_percent": 94
+  },
+  "encounter": {
+    "name": "ENC-0009",
+    "encounter_date": "2026-12-09",
+    "practitioner": "Dr. Demo A",
+    "symptoms": "Thigh and back pain, fever",
+    "diagnosis": "Vaso-occlusive crisis",
+    "encounter_comment": "Pain in left thigh and lower back since yesterday, 8 out of 10. Says it is 'my usual crisis'. Fever since last night. Mild cough. Drank little water today. No malaria test or blood count done. Plan: analgesia and discharge home with advice to drink water.",
+    "drug_prescription": [
+      {
+        "drug_code": "Paracetamol",
+        "dosage": "1 g three times daily",
+        "period": "3 days"
+      }
+    ],
+    "lab_test_prescription": []
+  },
+  "lab_tests": []
+}

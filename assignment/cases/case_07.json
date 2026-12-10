@@ -1,0 +1,67 @@
+{
+  "case_id": "CASE-07",
+  "patient": {
+    "patient_id": "PT-0007",
+    "patient_name": "Chantal Uwimana",
+    "sex": "Female",
+    "dob": "1995-02-08",
+    "allergies": "No known allergies",
+    "medical_history": "Chronic hypertension (2022). Previous pregnancy uncomplicated.",
+    "medication": "Enalapril 10 mg once daily; Folic acid 5 mg daily",
+    "pregnancy": {
+      "gravida_para": "G2P1",
+      "gestation": "12 weeks 3 days",
+      "edd": "2027-06-18"
+    }
+  },
+  "vital_signs": {
+    "signs_date": "2026-12-07",
+    "temperature": 36.6,
+    "pulse": 82,
+    "respiratory_rate": 16,
+    "bp": "138/88",
+    "weight": 66,
+    "height": 161
+  },
+  "previous_vital_signs": [
+    {
+      "signs_date": "2026-10-12",
+      "bp": "132/84",
+      "weight": 65
+    }
+  ],
+  "encounter": {
+    "name": "ENC-0007",
+    "encounter_date": "2026-12-07",
+    "practitioner": "Dr. Demo A",
+    "symptoms": "First antenatal visit, routine",
+    "diagnosis": "Chronic hypertension in early pregnancy",
+    "encounter_comment": "First antenatal visit at 12 weeks. Positive pregnancy test about 6 weeks ago. Has continued all her usual tablets. No headache, visual symptoms or swelling.",
+    "drug_prescription": [
+      {
+        "drug_code": "Enalapril",
+        "dosage": "10 mg once daily",
+        "period": "30 days"
+      },
+      {
+        "drug_code": "Folic acid",
+        "dosage": "5 mg once daily",
+        "period": "30 days"
+      }
+    ],
+    "lab_test_prescription": []
+  },
+  "lab_tests": [
+    {
+      "lab_test_name": "Urine dipstick protein",
+      "result_value": "Negative",
+      "date": "2026-12-07"
+    },
+    {
+      "lab_test_name": "Serum creatinine",
+      "result_value": 68,
+      "unit": "µmol/L",
+      "date": "2026-12-07"
+    }
+  ]
+}

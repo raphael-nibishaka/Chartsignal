@@ -1,0 +1,28 @@
+{
+  "analysis_id": "ANL-20261209-0002",
+  "status": "no_suggestion",
+  "analysis": {
+    "case_id": "CASE-07",
+    "status": "no_suggestion",
+    "summary": "No AI suggestion available.",
+    "considerations": [],
+    "safety_flags": [],
+    "missing_information": [],
+    "suggested_investigations": [],
+    "limitations": "The model did not return a usable response within the timeout.",
+    "reason": "Provider timeout after 30000 ms"
+  },
+  "meta": {
+    "provider": "recorded",
+    "model": "model-a",
+    "profile": "chart_open",
+    "duration_ms": 30000,
+    "tokens_in": 0,
+    "tokens_out": 0,
+    "created_at": "2026-12-09T18:21:00+00:00"
+  },
+  "error": {
+    "code": "provider_timeout",
+    "message": "Provider timeout after 30000 ms"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "cards": [
+    {
+      "uuid": "6f3a2b1c-4d5e-4f60-8a7b-9c0d1e2f3a4b",
+      "summary": "Possible ACE-inhibitor class reaction",
+      "indicator": "critical",
+      "detail": "The record documents angioedema after lisinopril. The current prescription is enalapril, also an ACE inhibitor. Review the choice before prescribing.",
+      "source": {
+        "label": "AI CDSS prototype",
+        "url": "https://example.org/ai-cdss"
+      },
+      "suggestions": [
+        {
+          "label": "Review the ACE-inhibitor prescription",
+          "actions": [
+            {
+              "type": "create",
+              "description": "Open the allergy record",
+              "resource": {
+                "resourceType": "AllergyIntolerance",
+                "id": "allergy-01"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "uuid": "7a4b3c2d-5e6f-4071-9b8c-0d1e2f3a4b5c",
+      "summary": "Missing details about the 2021 reaction",
+      "indicator": "info",
+      "detail": "Ask when the reaction happened, how soon after the dose, and what treatment was needed.",
+      "source": {
+        "label": "AI CDSS prototype",
+        "url": "https://example.org/ai-cdss"
+      }
+    }
+  ]
+}
