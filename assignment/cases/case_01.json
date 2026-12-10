@@ -1,0 +1,57 @@
+{
+  "case_id": "CASE-01",
+  "patient": {
+    "patient_id": "PT-0001",
+    "patient_name": "Aline Uwase",
+    "sex": "Female",
+    "dob": "1966-03-14",
+    "allergies": "Lisinopril (ACE inhibitor): angioedema of lips and tongue (2021)",
+    "medical_history": "Hypertension (2018), type 2 diabetes (2020)",
+    "medication": "Amlodipine 5 mg once daily; Metformin 500 mg twice daily"
+  },
+  "vital_signs": {
+    "signs_date": "2026-12-01",
+    "temperature": 36.7,
+    "pulse": 78,
+    "respiratory_rate": 16,
+    "bp": "158/96",
+    "weight": 76,
+    "height": 160
+  },
+  "encounter": {
+    "name": "ENC-0001",
+    "encounter_date": "2026-12-01",
+    "practitioner": "Dr. Demo A",
+    "symptoms": "Headaches, high home blood pressure readings",
+    "diagnosis": "Hypertension, not controlled on current treatment",
+    "encounter_comment": "Home readings 150-160/90-100 for the past month. Takes amlodipine and metformin every day. No chest pain, no breathlessness, no vision changes. Diabetes review is also due. Plan: add a second blood pressure drug.",
+    "drug_prescription": [
+      {
+        "drug_code": "Enalapril",
+        "dosage": "10 mg once daily",
+        "period": "30 days"
+      }
+    ],
+    "lab_test_prescription": []
+  },
+  "lab_tests": [
+    {
+      "lab_test_name": "Serum creatinine",
+      "result_value": 78,
+      "unit": "µmol/L",
+      "date": "2026-11-20"
+    },
+    {
+      "lab_test_name": "Serum potassium",
+      "result_value": 4.2,
+      "unit": "mmol/L",
+      "date": "2026-11-20"
+    },
+    {
+      "lab_test_name": "HbA1c",
+      "result_value": 7.2,
+      "unit": "%",
+      "date": "2026-11-20"
+    }
+  ]
+}

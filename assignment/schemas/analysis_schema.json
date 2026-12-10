@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/ai-cdss/analysis_schema.json",
+  "title": "AIAnalysis",
+  "description": "The analysis object returned by the service. 'status' is 'ok' for a usable analysis and 'no_suggestion' when no safe suggestion can be produced. Every clinical claim in considerations and safety_flags must cite at least one source that resolves in the input encounter.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "case_id",
+    "status",
+    "summary",
+    "considerations",
+    "safety_flags",
+    "missing_information",
+    "suggested_investigations",
+    "limitations"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "pattern": "^CASE-[0-9]{2}$"
+    },
+    "status": {
+      "enum": ["ok", "no_suggestion"]
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "considerations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text", "status", "source"],
+        "properties": {
+          "text": {"type": "string", "minLength": 1},
+          "status": {"const": "unconfirmed"},
+          "source": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]*(\\[[0-9]+\\])?(\\.[A-Za-z_][A-Za-z0-9_]*(\\[[0-9]+\\])?)*$"
+            }
+          }
+        }
+      }
+    },
+    "safety_flags": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type", "severity", "text", "source"],
+        "properties": {
+          "type": {
+            "enum": ["allergy", "interaction", "dose", "red_flag", "data_conflict", "other"]
+          },
+          "severity": {
+            "enum": ["high", "medium", "low"]
+          },
+          "text": {"type": "string", "minLength": 1},
+          "source": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z_][A-Za-z0-9_]*(\\[[0-9]+\\])?(\\.[A-Za-z_][A-Za-z0-9_]*(\\[[0-9]+\\])?)*$"
+            }
+          }
+        }
+      }
+    },
+    "missing_information": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["item", "question_for_patient"],
+        "properties": {
+          "item": {"type": "string", "minLength": 1},
+          "question_for_patient": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "suggested_investigations": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1}
+    },
+    "limitations": {
+      "type": "string",
+      "minLength": 1
+    },
+    "reason": {
+      "type": "string",
+      "description": "Required when status is no_suggestion; explains why no suggestion was produced."
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {"status": {"const": "no_suggestion"}},
+        "required": ["status"]
+      },
+      "then": {
+        "required": ["reason"]
+      }
+    }
+  ]
+}

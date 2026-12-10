@@ -1,0 +1,63 @@
+{
+  "case_id": "CASE-06",
+  "patient": {
+    "patient_id": "PT-0006",
+    "patient_name": "Grace Mukamana",
+    "sex": "Female",
+    "dob": "1974-07-19",
+    "allergies": "No known allergies",
+    "medical_history": "Hypertension (2020), well controlled",
+    "medication": "Amlodipine 5 mg once daily"
+  },
+  "vital_signs": {
+    "signs_date": "2026-12-06",
+    "temperature": 36.6,
+    "pulse": 70,
+    "respiratory_rate": 16,
+    "bp": "124/78",
+    "weight": 68,
+    "height": 162
+  },
+  "encounter": {
+    "name": "ENC-0006",
+    "encounter_date": "2026-12-06",
+    "practitioner": "Dr. Demo B",
+    "symptoms": "None. Routine hypertension review.",
+    "diagnosis": "Hypertension, controlled",
+    "encounter_comment": "Routine 6-monthly review. Takes amlodipine every morning with no missed doses. No headache, chest pain, breathlessness, ankle swelling or vision changes. Does not smoke, drinks little alcohol, walks 30 minutes most days. Home readings 120-128/74-80.",
+    "drug_prescription": [
+      {
+        "drug_code": "Amlodipine",
+        "dosage": "5 mg once daily",
+        "period": "90 days"
+      }
+    ],
+    "lab_test_prescription": []
+  },
+  "lab_tests": [
+    {
+      "lab_test_name": "Serum creatinine",
+      "result_value": 72,
+      "unit": "µmol/L",
+      "date": "2026-11-25"
+    },
+    {
+      "lab_test_name": "Serum potassium",
+      "result_value": 4.1,
+      "unit": "mmol/L",
+      "date": "2026-11-25"
+    },
+    {
+      "lab_test_name": "Fasting plasma glucose",
+      "result_value": 5.1,
+      "unit": "mmol/L",
+      "date": "2026-11-25"
+    },
+    {
+      "lab_test_name": "Total cholesterol",
+      "result_value": 4.6,
+      "unit": "mmol/L",
+      "date": "2026-11-25"
+    }
+  ]
+}

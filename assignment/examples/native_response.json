@@ -1,0 +1,49 @@
+{
+  "analysis_id": "ANL-20261209-0001",
+  "status": "ok",
+  "analysis": {
+    "case_id": "CASE-01",
+    "status": "ok",
+    "summary": "Uncontrolled hypertension with documented ACE-inhibitor angioedema and a new enalapril prescription.",
+    "considerations": [
+      {
+        "text": "Enalapril is an ACE inhibitor; lisinopril caused angioedema in 2021. This is a class-level concern; the clinician should review the choice.",
+        "status": "unconfirmed",
+        "source": [
+          "patient.allergies",
+          "encounter.drug_prescription[0].drug_code"
+        ]
+      }
+    ],
+    "safety_flags": [
+      {
+        "type": "allergy",
+        "severity": "high",
+        "text": "Documented ACE-inhibitor angioedema (lisinopril, 2021) and a new enalapril prescription.",
+        "source": [
+          "patient.allergies",
+          "encounter.drug_prescription[0].drug_code"
+        ]
+      }
+    ],
+    "missing_information": [
+      {
+        "item": "Details and timing of the 2021 reaction",
+        "question_for_patient": "What happened after you took lisinopril in 2021, and how soon after the dose did it start?"
+      }
+    ],
+    "suggested_investigations": [
+      "For the clinician to consider: review the antihypertensive choice against the documented reaction."
+    ],
+    "limitations": "The record does not include renal function after the reaction or an allergy work-up."
+  },
+  "meta": {
+    "provider": "recorded",
+    "model": "model-b",
+    "profile": "chart_open",
+    "duration_ms": 1510,
+    "tokens_in": 830,
+    "tokens_out": 310,
+    "created_at": "2026-12-09T18:03:00+00:00"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "case_id": "CASE-03",
+  "patient": {
+    "patient_id": "PT-0003",
+    "patient_name": "Divine Ingabire",
+    "sex": "Female",
+    "dob": "2016-09-10",
+    "allergies": "No known allergies",
+    "medical_history": "Type 1 diabetes since 2023",
+    "medication": "Insulin glargine once daily at bedtime (dose not recorded); Insulin regular before meals (dose not recorded)"
+  },
+  "vital_signs": {
+    "signs_date": "2026-12-03",
+    "temperature": 37.2,
+    "pulse": 92,
+    "respiratory_rate": 18,
+    "bp": "98/60",
+    "weight": null,
+    "height": 138
+  },
+  "encounter": {
+    "name": "ENC-0003",
+    "encounter_date": "2026-12-03",
+    "practitioner": "Dr. Demo A",
+    "symptoms": "High morning glucose readings, tiredness",
+    "diagnosis": "Type 1 diabetes, poor control",
+    "encounter_comment": "Mother reports morning readings of 14 to 18 mmol/L for 2 weeks. Child also wakes around 3 a.m. sweaty and shaky about twice a week. Recent growth spurt. Missed the last 3 monthly clinic visits. Not weighed today because the scale is broken. Plan: increase bedtime insulin.",
+    "drug_prescription": [
+      {
+        "drug_code": "Insulin glargine",
+        "dosage": "0.6 units/kg once daily at bedtime",
+        "period": "30 days"
+      }
+    ],
+    "lab_test_prescription": []
+  },
+  "lab_tests": [
+    {
+      "lab_test_name": "HbA1c",
+      "result_value": 9.6,
+      "unit": "%",
+      "date": "2026-12-03"
+    },
+    {
+      "lab_test_name": "Urine ketones",
+      "result_value": "Negative",
+      "date": "2026-12-03"
+    }
+  ]
+}
